@@ -1,0 +1,2 @@
+Model,Threshold,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Specificity,True_Negative,False_Positive,False_Negative,True_Positive
+Random Forest + XGBoost Ensemble,0.5,0.7285215917377851,0.311685393258427,0.7847241867043847,0.4461600321672698,0.8301953442876748,0.719421989145121,31415,12252,1522,5548
